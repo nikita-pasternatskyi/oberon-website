@@ -6,8 +6,7 @@
 //   GitHub Release and paste the asset URL here, e.g.
 //   "https://github.com/<user>/<repo>/releases/download/v0.1.0/Oberon-Windows.zip"
 window.OBERON_CONFIG = {
-  // "latest/download" always points at the newest Release's file with this name.
-  downloadUrl: "https://github.com/nikita-pasternatskyi/oberon-website/releases/latest/download/FellowShipBuild-Mono.zip",
+  downloadUrl: "https://github.com/nikita-pasternatskyi/oberon-website/releases/download/Build/FellowShipBuild-Mono.zip",
   version: "DEV-BUILD-0.0.1",
   platform: "Windows 10 / 11 · 64-bit",
   size: "~390 MB",

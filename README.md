@@ -30,12 +30,12 @@ Pages can't host files over 100 MB, so the build goes in a GitHub Release:
 1. Zip the build **without** the
    `oberon-unity-project_BackUpThisFolder_ButDontShipItWithYourGame` folder.
 2. Name the zip exactly `FellowShipBuild-Mono.zip`.
-3. On GitHub, go to **Releases → Draft a new release**, create a tag (e.g. `v0.0.1`),
-   attach the zip and publish.
+3. Attach it to the Release with the tag `Build` (replace the old file there).
 
-The download button points at `releases/latest/download/FellowShipBuild-Mono.zip`, so it
-always gets the newest release's zip, and you don't need to change the site. Update
-`version` and `size` in `js/config.js` when the build changes.
+The download button points at
+`https://github.com/nikita-pasternatskyi/oberon-website/releases/download/Build/FellowShipBuild-Mono.zip`
+(set in `js/config.js`). If you use a different tag or file name, change it there.
+Update `version` and `size` in `js/config.js` when the build changes.
 
 ## After changing CSS or media data
 
