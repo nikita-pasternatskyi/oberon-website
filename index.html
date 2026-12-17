@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oberon</title>
+  <meta name="description" content="Oberon is a dungeon roguelite. Play as Oberon, a minotaur banished into the realm of his patron god, Minos, and the other banished souls he meets there. Download the dev build for Windows.">
+  <meta property="og:title" content="Oberon">
+  <meta property="og:description" content="A dungeon roguelite. Banished into the realm of his patron god, a minotaur fights to find a way out.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nikita-pasternatskyi.github.io/oberon-website/">
+  <meta property="og:image" content="https://nikita-pasternatskyi.github.io/oberon-website/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0c1017">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/caesar-dressing.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/grenze-light.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar" id="topbar">
+    <a class="topbar__logo" href="#top" aria-label="Oberon, back to top">
+      <img src="assets/img/logo.webp" alt="" width="1400" height="460">
+    </a>
+    <nav class="topbar__nav" aria-label="Sections">
+      <a href="#story">Story</a>
+      <a href="#characters">Characters</a>
+      <a href="#gameplay">Gameplay</a>
+      <a href="#boons">Boons</a>
+      <a href="#world">World</a>
+      <a href="#about">About</a>
+      <a href="#fellowship">Fellowship</a>
+      <a href="#download" class="topbar__cta">Download</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ HERO -->
+    <section class="hero" id="top">
+      <div class="hero__slides" id="hero-slides" aria-hidden="true"></div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__fog" aria-hidden="true"></div>
+      <div class="hero__art appear appear--late" aria-hidden="true">
+        <img class="hero__oberon" src="assets/img/oberon-shot.webp" alt="" width="1400" height="1400" fetchpriority="high">
+      </div>
+      <p class="hero__build" data-config="version">DEV-BUILD-0.0.1</p>
+
+      <div class="hero__inner">
+        <div class="hero__left appear">
+          <h1 class="hero__logo">
+            <img src="assets/img/logo.webp" alt="Oberon" width="1400" height="460">
+          </h1>
+          <p class="hero__genre">A dungeon roguelite</p>
+          <p class="hero__tagline">Banished into the realm of his patron god,<br>a minotaur fights to find a way out.</p>
+
+          <div class="menu" role="list">
+            <a class="ob-btn" role="listitem" href="#download"><span class="ob-btn__flame" aria-hidden="true"></span><span class="ob-btn__text">Play</span></a>
+            <a class="ob-btn" role="listitem" href="#story"><span class="ob-btn__flame" aria-hidden="true"></span><span class="ob-btn__text">Story</span></a>
+            <a class="ob-btn" role="listitem" href="#gameplay"><span class="ob-btn__flame" aria-hidden="true"></span><span class="ob-btn__text">Gameplay</span></a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="hero__location" id="hero-location" aria-live="off"></p>
+      <a class="hero__scroll" href="#story" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============================================================ OBERON -->
+    <section class="section oberon" id="story">
+      <div class="oberon__art reveal" aria-hidden="true">
+        <img class="oberon__arc" src="assets/img/arc.webp" alt="" width="800" height="1139" loading="lazy">
+        <img class="oberon__sketch" src="assets/img/oberon-sketch.webp" alt="" width="999" height="1350" loading="lazy">
+      </div>
+      <div class="oberon__copy reveal">
+        <p class="eyebrow">The Banished</p>
+        <h2 class="section__title">Oberon</h2>
+        <p class="lead">You play as Oberon, a minotaur banished into the realm of his patron god, Minos.</p>
+        <blockquote class="oberon__quote">There, he is sentenced to fight and wander for eternity.</blockquote>
+      </div>
+    </section>
+
+    <!-- ============================================================ CAMP & ROSTER -->
+    <section class="section roster" id="characters">
+      <div class="roster__intro">
+        <p class="eyebrow reveal">The Camp</p>
+        <h2 class="section__title reveal">Banished Souls</h2>
+        <p class="lead reveal">Eventually Oberon is found by a small camp of survivors. It becomes his base. Between journeys he returns there to change his loadout and deposit the resources he has gathered.</p>
+        <p class="section__sub reveal">He isn't the only one Minos has condemned. Along the way you find other banished souls and recruit them as playable characters.</p>
+      </div>
+
+      <div class="roster__grid">
+        <article class="hero-card reveal">
+          <div class="hero-card__img" data-media="roster.oberon"></div>
+          <div class="hero-card__body">
+            <p class="hero-card__role">Minotaur Warrior</p>
+            <h3>Oberon</h3>
+            <p>Cleaves through Minos's realm with his axe, and grows deadlier the more Rage he builds.</p>
+          </div>
+        </article>
+        <article class="hero-card reveal">
+          <div class="hero-card__img" data-media="roster.kalipso"></div>
+          <div class="hero-card__body">
+            <p class="hero-card__role">Mermaid Mage</p>
+            <h3>Kalipso</h3>
+            <p>Overwhelms her opponents with her Ectoplasmic Water.</p>
+          </div>
+        </article>
+        <article class="hero-card reveal">
+          <div class="hero-card__img" data-media="roster.goby"></div>
+          <div class="hero-card__body">
+            <p class="hero-card__role">Goblin Crossbowman</p>
+            <h3>Goby</h3>
+            <p>Crafts his own boons from the scraps he finds along the way.</p>
+            <div class="hero-card__extras">
+              <div data-media="roster.gobyMasked"></div>
+              <div data-media="roster.gobyCrossbow"></div>
+            </div>
+          </div>
+        </article>
+        <article class="hero-card reveal">
+          <div class="hero-card__img" data-media="roster.llostro"></div>
+          <div class="hero-card__body">
+            <p class="hero-card__role">Dark Elf</p>
+            <h3>Llostro</h3>
+            <p>A lonely mage who taps into great power through his Dynastic Magic Grimoire.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="hook reveal">
+        <p>They all want the same thing: to escape Minos's realm and return to their old lives. They soon learn that it's impossible.</p>
+        <p class="hook__turn">But Minos is not the only god in his realm.</p>
+        <p>With that god's help they take the fight to Minos, hoping to escape and put an end to his realm.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================ GAMEPLAY -->
+    <section class="section gameplay" id="gameplay">
+      <p class="eyebrow reveal">Gameplay</p>
+      <h2 class="section__title reveal">Fight. Die. Descend Again.</h2>
+      <p class="section__sub reveal">A dungeon roguelite that sits between the fast room-to-room runs of <em>Hades</em> and the weight and grit of <em>No Rest for the Wicked</em>. Every run takes you deeper into the Labirinthian.</p>
+
+      <div class="pillars reveal">
+        <p class="pillars__lead">If you know <em>Hades</em>, you know the loop. Oberon takes it into dark fantasy: a cruel god's realm of rot, blood and ruin, where every exile is fighting for a way out.</p>
+        <ul>
+          <li><b>More than one hero</b><span>Recruit other banished souls, each with their own weapon and way of fighting.</span></li>
+        </ul>
+      </div>
+
+      <p class="kit-note reveal"><b>Oberon's kit.</b> Rage, Carnage and his combo strings belong to Oberon. Every banished soul you recruit fights their own way, with mechanics of their own.</p>
+      <div class="mechanics">
+        <article class="mech mech--rage reveal">
+          <h3>Rage</h3>
+          <p>Hitting enemies fills Oberon's Rage, and kills fill it faster. Spend it to heal a heart mid-fight, or to fuel your special ability: an area attack, a burst of speed, whatever you've slotted in.</p>
+          <div class="meter" aria-hidden="true"><span></span></div>
+        </article>
+        <article class="mech mech--carnage reveal">
+          <h3>Carnage</h3>
+          <p>Every hit and kill adds to Carnage, and it doesn't drain during a run. Before you set out, choose what your Carnage empowers. It resets when the run ends.</p>
+          <div class="meter meter--carnage" aria-hidden="true"><span></span></div>
+        </article>
+        <article class="mech reveal">
+          <h3>Your Combos</h3>
+          <p>Choose your attack string: a fast left-right-left flurry, or two swings that set up one crushing third strike.</p>
+          <div class="combo" aria-hidden="true"><span>L</span><span>R</span><span>L</span><i>or</i><span>L</span><span>R</span><span class="combo__heavy">!</span></div>
+        </article>
+      </div>
+
+      <div class="axe reveal">
+        <div class="axe__img" data-media="gameplay.axe"></div>
+        <div class="axe__text">
+          <h3>The Axe Is His Body</h3>
+          <p>Each upgrade raises the axe's rarity, which improves its stats and opens more enchantment slots. Enchantments add passive effects that combine with your boons. Special rarity enchantments are used up when applied, and they are the only way to push the axe past Epic.</p>
+          <ol class="rarity-ladder" aria-label="Weapon rarities and enchantment slots">
+            <li class="rarity--common"><b>Common</b><span>1 slot</span></li>
+            <li class="rarity--uncommon"><b>Uncommon</b><span>2 slots</span></li>
+            <li class="rarity--rare"><b>Rare</b><span>3 slots</span></li>
+            <li class="rarity--epic"><b>Epic</b><span>5 slots</span></li>
+            <li class="rarity--legendary"><b>Legendary</b><span>7 slots</span></li>
+            <li class="rarity--mythical"><b>Mythical</b><span>10 slots</span></li>
+          </ol>
+        </div>
+      </div>
+      <p class="wip-note reveal">Oberon is in active development. Systems shown here will change.</p>
+    </section>
+
+    <!-- ============================================================ BOONS -->
+    <section class="section boons" id="boons">
+      <p class="eyebrow reveal">Gifts of the Beast Gods</p>
+      <h2 class="section__title reveal">Boons</h2>
+      <p class="section__sub reveal">Boons are powers you collect during a run. They stack, combine with each other, and are lost when the run ends. Pick one to read it.</p>
+
+      <div class="boon-menu reveal">
+        <div class="boon-menu__panel boon-menu__grid" id="boon-grid" role="listbox" aria-label="Boons"></div>
+
+        <article class="boon-menu__panel boon-detail" id="boon-detail" aria-live="polite">
+          <div class="boon-detail__art">
+            <img id="boon-detail-img" src="" alt="">
+            <img class="boon-detail__frame" id="boon-detail-frame" src="assets/img/frame-def.png" alt="">
+          </div>
+          <div class="boon-detail__text">
+            <h3 class="boon-detail__name" id="boon-detail-name"></h3>
+            <p class="boon-detail__meta" id="boon-detail-meta"></p>
+            <p class="boon-detail__desc" id="boon-detail-desc"></p>
+            <p class="boon-detail__lore" id="boon-detail-lore"></p>
+          </div>
+        </article>
+      </div>
+
+      <figure class="screenshot reveal" data-media="gameplay.boonMenu">
+        <figcaption>The boon menu in game</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============================================================ WORLD -->
+    <section class="section world" id="world">
+      <p class="eyebrow reveal">The Labirinthian</p>
+      <h2 class="section__title reveal">A Realm Built on Ruin</h2>
+      <p class="section__sub reveal">The never-ending, ever-shifting halls of Minos's realm.</p>
+      <div class="world__grid" id="world-grid"></div>
+
+      <div class="brood reveal">
+        <div class="brood__img" data-media="enemies.spider"></div>
+        <div class="brood__text">
+          <p class="eyebrow">Denizens</p>
+          <h3>The Brood</h3>
+          <p>Spiders infest the dark corners of the Labirinthian. Their webs are sticky and unnaturally durable, they're quick, and there are always more of them.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ BOON ART -->
+    <section class="section art" id="art">
+      <p class="eyebrow reveal">Illustrations</p>
+      <h2 class="section__title reveal">Boon Art</h2>
+      <div class="art__grid" id="art-grid"></div>
+    </section>
+
+    <!-- ============================================================ ABOUT US -->
+    <section class="section about" id="about">
+      <p class="eyebrow reveal">Gear Developments</p>
+      <h2 class="section__title reveal">About Us</h2>
+      <p class="lead reveal">We're a small team of two, building the game we've always dreamed of making.</p>
+      <p class="section__sub reveal">We've used Unity professionally for two years, and for years before that while learning. Each of us has spent more than a decade studying and practising our own craft.</p>
+
+      <ul class="about__stats reveal" aria-label="The team in numbers">
+        <li><b>2</b><span>people, one dream game</span></li>
+        <li><b>2</b><span>years of professional Unity work</span></li>
+        <li><b>10+</b><span>years each in our craft</span></li>
+      </ul>
+
+      <div class="about__team">
+        <article class="member reveal">
+          <span class="member__glyph" aria-hidden="true">&lt;/&gt;</span>
+          <img class="member__portrait" src="assets/img/team/mykyta.webp" alt="Portrait of Mykyta" width="640" height="640" loading="lazy">
+          <p class="member__role">Programmer</p>
+          <h3>Mykyta</h3>
+          <p>10+ years of study and practice in programming. Builds the combat, boons and every system that makes a run tick.</p>
+        </article>
+        <article class="member reveal">
+          <span class="member__glyph" aria-hidden="true">&#9670;</span>
+          <img class="member__portrait" src="assets/img/team/muti.webp" alt="Portrait of Muti" width="640" height="640" loading="lazy">
+          <p class="member__role">Artist &amp; Sculptor</p>
+          <h3>Muti</h3>
+          <p>10+ years of study and practice in sculpting. Shapes Oberon, the banished souls and the creatures that hunt them.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================ FELLOWSHIP -->
+    <section class="section fellowship" id="fellowship">
+      <p class="eyebrow reveal">Unity Fellowship</p>
+      <h2 class="section__title reveal">What the Fellowship Would Change</h2>
+      <p class="section__sub reveal">Right now Oberon gets 30–40% of our time. With the Fellowship's support, here's how that changes.</p>
+
+      <div class="pledges">
+        <article class="pledge reveal">
+          <span class="pledge__num">I</span>
+          <h3>Full-Time Focus</h3>
+          <p>The funding lets my team and me work on Oberon full time, instead of fitting it into 30–40% of our week.</p>
+          <div class="focus" aria-label="Time spent on Oberon: from 30 to 40 percent now to 100 percent">
+            <div class="focus__row"><span>Now</span><div class="focus__bar"><i style="width: 35%"></i></div><b>30–40%</b></div>
+            <div class="focus__row"><span>Funded</span><div class="focus__bar"><i class="is-full" style="width: 100%"></i></div><b>100%</b></div>
+          </div>
+        </article>
+        <article class="pledge reveal">
+          <span class="pledge__num">II</span>
+          <h3>Voices &amp; Music</h3>
+          <p>We can hire voice actors and sound and music producers to give Oberon a memorable soundtrack, and give its characters real voices.</p>
+          <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+        <article class="pledge reveal">
+          <span class="pledge__num">III</span>
+          <h3>The Hades Blueprint</h3>
+          <p>We'll follow the release path the Hades games took: launch in Early Access on Steam, then keep adding content as development continues.</p>
+        </article>
+      </div>
+
+      <ol class="roadmap reveal" aria-label="Release roadmap">
+        <li class="roadmap__step is-done">
+          <span class="roadmap__when">Today</span>
+          <h4>Fellowship build</h4>
+          <p>A playable dev build of Oberon, available below.</p>
+        </li>
+        <li class="roadmap__step is-target">
+          <span class="roadmap__when">End of 2027 – early 2028</span>
+          <h4>Steam Early Access</h4>
+          <p>Full gameplay for Oberon and the first three realms.</p>
+        </li>
+        <li class="roadmap__step">
+          <span class="roadmap__when">During Early Access</span>
+          <h4>Content updates</h4>
+          <p>New realms, more boons, and the other banished souls joining the roster.</p>
+        </li>
+        <li class="roadmap__step">
+          <span class="roadmap__when">1.0</span>
+          <h4>Full release</h4>
+          <p>The fight against Minos, all the way to the end.</p>
+        </li>
+      </ol>
+
+      <!-- Scope and budget for the first milestone (Steam Early Access) -->
+      <div class="plan">
+        <article class="plan__scope reveal">
+          <p class="eyebrow">Scope</p>
+          <h3>Early Access: The First Milestone</h3>
+          <ul class="scope-list">
+            <li>Built in <b>Unity</b></li>
+            <li><b>Replayable runs</b>, made to be played again and again</li>
+            <li><b>3+ realms</b> with unique visuals and soundscapes, each with its own enemies and bosses</li>
+            <li><b>20+ character-specific boons</b></li>
+            <li><b>3 playable characters</b>: Oberon and two more, still to be decided</li>
+            <li><b>PC/Steam first</b>, with <b>Steam Deck</b> support</li>
+          </ul>
+        </article>
+
+        <article class="plan__budget reveal">
+          <p class="eyebrow">Budget</p>
+          <h3>Where the Money Goes</h3>
+          <div class="budget">
+            <div class="donut" role="img" aria-label="Budget split: Art 29%, Code 28.3%, Design 18.4%, Audio 15.3%, Overheads 9%">
+              <div class="donut__hole"><b>Early</b><span>Access</span></div>
+            </div>
+            <ul class="budget__legend">
+              <li style="--c: var(--ember)"><i></i><b>Art</b><em>29.0%</em><span>Characters, realms, enemies and animation</span></li>
+              <li style="--c: var(--gold)"><i></i><b>Code</b><em>28.3%</em><span>Combat, boons, runs, tools and Steam Deck support</span></li>
+              <li style="--c: var(--glow)"><i></i><b>Design</b><em>18.4%</em><span>Combat feel, boons, realm layouts and balancing</span></li>
+              <li style="--c: var(--r-epic)"><i></i><b>Audio</b><em>15.3%</em><span>Music, sound design and voice acting</span></li>
+              <li style="--c: rgba(200, 204, 210, 0.55)"><i></i><b>Overheads</b><em>9.0%</em><span>Software, hardware, legal and store fees</span></li>
+            </ul>
+          </div>
+          <p class="budget__qa"><b>No separate QA budget.</b> Early Access is our testing ground: players get the game early, and their bug reports and feedback shape every update before 1.0.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================ DOWNLOAD -->
+    <section class="section download" id="download">
+      <div class="download__tab reveal">
+        <div class="download__content">
+          <h2 class="section__title">Enter the Maze</h2>
+          <p class="download__build" data-config="version"></p>
+
+          <a class="ob-btn ob-btn--wide" id="download-btn" href="https://github.com/nikita-pasternatskyi/oberon-website/releases/latest/download/Oberon-Windows.zip">
+            <span class="ob-btn__flame" aria-hidden="true"></span>
+            <span class="ob-btn__text">Download</span>
+          </a>
+
+          <p class="download__meta">
+            <span data-config="platform"></span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span data-config="size"></span>
+          </p>
+          <ul class="download__reqs" id="download-reqs"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ TECH -->
+    <section class="tech" aria-label="Technology">
+      <p>Built with</p>
+      <ul>
+        <li>Unity 6.7 LTS</li>
+        <li>Universal Render Pipeline</li>
+        <li>UI Toolkit</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/img/gear-developments.webp" alt="Gear Developments" width="600" height="176" loading="lazy">
+    <p>&copy; <span id="year">2026</span> Gear Developments. Oberon is a work in progress; expect rough edges.</p>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <p id="lightbox-title"></p>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="assets/data/boons.js"></script>
+  <script src="assets/data/media.js?v=5"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

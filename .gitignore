@@ -1,0 +1,3 @@
+# Game builds go in GitHub Releases, not in the repo (Pages limit: 100 MB per file).
+*.zip
+downloads/
